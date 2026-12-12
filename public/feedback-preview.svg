@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" role="img" aria-labelledby="title desc">
+  <title id="title">Feedback platform interface illustration</title>
+  <desc id="desc">A conceptual dashboard showing feedback forms, responses, and charts.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#faf9ff"/><stop offset="1" stop-color="#f2f0fc"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7258ed"/><stop offset="1" stop-color="#ac8cff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#29234e" flood-opacity=".09"/></filter>
+  </defs>
+  <rect width="1400" height="800" fill="url(#canvas)"/>
+  <rect width="264" height="800" fill="#211b40"/>
+  <rect x="33" y="35" width="43" height="43" rx="14" fill="url(#violet)"/>
+  <path d="M47 55h15M47 63h10" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <text x="92" y="66" fill="white" font-family="Arial,sans-serif" font-size="25" font-weight="700">feedback<tspan fill="#b9a6ff">.</tspan></text>
+  <text x="38" y="143" fill="#8f89b0" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">WORKSPACE</text>
+  <rect x="22" y="167" width="220" height="49" rx="11" fill="#3f356d"/>
+  <circle cx="49" cy="191" r="8" fill="#bba8ff"/>
+  <text x="69" y="198" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="700">Overview</text>
+  <g fill="#aba6c5" font-family="Arial,sans-serif" font-size="16"><text x="69" y="265">My forms</text><text x="69" y="319">Responses</text><text x="69" y="373">Analytics</text><text x="69" y="427">Settings</text></g>
+  <g stroke="#8d87aa" stroke-width="2" fill="none"><rect x="41" y="248" width="15" height="17" rx="3"/><path d="M42 311h15m-15 5h10"/><path d="M42 362v14m7-19v19m7-8v8"/><circle cx="49" cy="421" r="8"/></g>
+  <circle cx="58" cy="736" r="22" fill="#6557a0"/><text x="50" y="742" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="700">P</text><text x="92" y="733" fill="white" font-family="Arial,sans-serif" font-size="14" font-weight="700">My workspace</text><text x="92" y="751" fill="#a8a2bf" font-family="Arial,sans-serif" font-size="11">ADMIN</text>
+  <text x="310" y="72" fill="#211b40" font-family="Arial,sans-serif" font-size="28" font-weight="700">Overview</text>
+  <text x="310" y="101" fill="#8c89a3" font-family="Arial,sans-serif" font-size="14">Create forms. Understand every response.</text>
+  <rect x="1150" y="43" width="203" height="49" rx="13" fill="url(#violet)"/>
+  <text x="1185" y="74" fill="white" font-family="Arial,sans-serif" font-size="15" font-weight="700">+ Create form</text>
+  <g filter="url(#shadow)"><rect x="310" y="139" width="315" height="145" rx="20" fill="white"/><rect x="642" y="139" width="315" height="145" rx="20" fill="white"/><rect x="974" y="139" width="379" height="145" rx="20" fill="white"/></g>
+  <g font-family="Arial,sans-serif"><text x="338" y="177" fill="#86839a" font-size="14">Active forms</text><text x="338" y="246" fill="#292347" font-size="43" font-weight="700">Forms</text><text x="670" y="177" fill="#86839a" font-size="14">New feedback</text><text x="670" y="246" fill="#292347" font-size="43" font-weight="700">Responses</text><text x="1002" y="177" fill="#86839a" font-size="14">Share instantly</text><text x="1002" y="246" fill="#292347" font-size="35" font-weight="700">Public links ↗</text></g>
+  <circle cx="577" cy="181" r="20" fill="#eee9ff"/><path d="M570 181h14m-7-7v14" stroke="#7459ec" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="909" cy="181" r="20" fill="#e6f6ee"/><path d="M903 181l4 4 9-10" stroke="#3ea77a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <g filter="url(#shadow)"><rect x="310" y="313" width="678" height="417" rx="20" fill="white"/><rect x="1005" y="313" width="348" height="417" rx="20" fill="white"/></g>
+  <text x="342" y="359" fill="#292347" font-family="Arial,sans-serif" font-size="21" font-weight="700">Response activity</text>
+  <text x="342" y="385" fill="#9b98a9" font-family="Arial,sans-serif" font-size="13">A view of how feedback flows in</text>
+  <line x1="352" y1="652" x2="949" y2="652" stroke="#e8e6f0" stroke-width="2"/>
+  <line x1="352" y1="576" x2="949" y2="576" stroke="#f0eff5" stroke-width="2"/>
+  <line x1="352" y1="500" x2="949" y2="500" stroke="#f0eff5" stroke-width="2"/>
+  <line x1="352" y1="424" x2="949" y2="424" stroke="#f0eff5" stroke-width="2"/>
+  <g fill="#cfc4ff"><rect x="384" y="568" width="41" height="84" rx="10"/><rect x="455" y="530" width="41" height="122" rx="10"/><rect x="526" y="548" width="41" height="104" rx="10"/><rect x="597" y="485" width="41" height="167" rx="10"/><rect x="668" y="511" width="41" height="141" rx="10"/><rect x="739" y="448" width="41" height="204" rx="10"/><rect x="810" y="472" width="41" height="180" rx="10"/><rect x="881" y="414" width="41" height="238" rx="10"/></g>
+  <g fill="#7459ec"><rect x="384" y="611" width="41" height="41" rx="8"/><rect x="455" y="589" width="41" height="63" rx="8"/><rect x="526" y="601" width="41" height="51" rx="8"/><rect x="597" y="563" width="41" height="89" rx="8"/><rect x="668" y="570" width="41" height="82" rx="8"/><rect x="739" y="544" width="41" height="108" rx="8"/><rect x="810" y="538" width="41" height="114" rx="8"/><rect x="881" y="514" width="41" height="138" rx="8"/></g>
+  <text x="1034" y="359" fill="#292347" font-family="Arial,sans-serif" font-size="21" font-weight="700">Recent forms</text>
+  <text x="1034" y="385" fill="#9b98a9" font-family="Arial,sans-serif" font-size="13">Organized in one place</text>
+  <g font-family="Arial,sans-serif"><rect x="1032" y="418" width="294" height="75" rx="12" fill="#f5f3ff"/><circle cx="1061" cy="455" r="15" fill="#e3dcff"/><text x="1056" y="461" fill="#7258ed" font-size="16">✦</text><text x="1091" y="453" fill="#34304c" font-size="14" font-weight="700">Product feedback</text><text x="1091" y="472" fill="#8b87a0" font-size="11">Public form · View responses</text><rect x="1032" y="510" width="294" height="75" rx="12" fill="#f5f3ff"/><circle cx="1061" cy="547" r="15" fill="#e3dcff"/><text x="1056" y="553" fill="#7258ed" font-size="16">✦</text><text x="1091" y="545" fill="#34304c" font-size="14" font-weight="700">Customer survey</text><text x="1091" y="564" fill="#8b87a0" font-size="11">Public form · View responses</text><rect x="1032" y="602" width="294" height="75" rx="12" fill="#f5f3ff"/><circle cx="1061" cy="639" r="15" fill="#e3dcff"/><text x="1056" y="645" fill="#7258ed" font-size="16">✦</text><text x="1091" y="637" fill="#34304c" font-size="14" font-weight="700">Event pulse</text><text x="1091" y="656" fill="#8b87a0" font-size="11">Public form · View responses</text></g>
+</svg>

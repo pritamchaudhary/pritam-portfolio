@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Pritam Kumar — Portfolio
 
-## Getting Started
+A personal portfolio for Pritam Kumar, built with Next.js 15, React 19, Motion, and Tailwind CSS. The visual system uses editorial typography, an interactive orbital hero, scroll motion, responsive project showcases, and detailed case studies.
 
-First, run the development server:
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+```
 
-## Learn More
+## Content
 
-To learn more about Next.js, take a look at the following resources:
+- Page composition: `app/page.js`; static homepage sections: `app/components/HomeSections.jsx`
+- Browser interactions: `app/components/HomeChrome.jsx`, `Hero.jsx`, `SystemExplorer.jsx`, and `EngineeringLab.jsx`
+- Project content and case studies: `app/data/projects.js` and `app/projects/[slug]/page.js`
+- Captured project interface tour: `app/components/ProjectTour.jsx` and screenshots in `public/`
+- Engineering notes: `app/data/notes.js` and `app/notes/[slug]/page.js`
+- Interactive system explorer: `app/components/SystemExplorer.jsx`
+- Import simulation: `app/components/EngineeringLab.jsx`
+- Quick navigation palette (`Ctrl+K` or `⌘K`): `app/components/CommandPalette.jsx`
+- Visual styles and responsive layout: `app/globals.css`
+- SEO metadata and fonts: `app/layout.js`
+- Canonical URL, sitemap, and robots: `app/data/site.js`, `app/sitemap.js`, and `app/robots.js`
+- Branded share preview and icon: `app/opengraph-image.js` and `app/icon.svg`
+- Resume: `public/pritam-resume.pdf`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Internal American Express work is described with high level diagrams and a clearly labeled local simulation. Public projects link to their repositories and to live deployments when available. The feedback platform hero visual is labeled as an illustration; its case study also includes screenshots of the actual frontend.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+All project tours use captured interface screens. Real Estate's hosted Firebase image URLs returned HTTP 402 during review, so its deployment is not presented as a reliable live demo. Once the media storage is repaired, restore the `live` URL in `app/data/projects.js`.
 
-## Deploy on Vercel
+The Vercel Hobby deployment needs no environment variables or database. It serves prebuilt pages and client-side interactions. Push this repository's `main` branch to update the connected Vercel project. GitHub Actions checks lint and build on pushes and pull requests.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The experience section and PDF resume list the American Express role as Jan 2026 to Present. The existing portrait is kept near its native 232 × 295 resolution.
