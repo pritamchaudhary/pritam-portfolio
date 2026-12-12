@@ -36,8 +36,12 @@ npm run build
 
 Internal American Express work is described with high level diagrams and a clearly labeled local simulation. Public projects link to their repositories and to live deployments when available. The feedback platform hero visual is labeled as an illustration; its case study also includes screenshots of the actual frontend.
 
-All project tours use captured interface screens. Real Estate's hosted Firebase image URLs returned HTTP 402 during review, so its deployment is not presented as a reliable live demo. Once the media storage is repaired, restore the `live` URL in `app/data/projects.js`.
+All project tours use captured interface screens. The Real Estate tour was refreshed from its current live deployment. Older sample listings there use clearly labeled illustrative images; the current Cloudinary images were checked in the browser.
 
-The Vercel Hobby deployment needs no environment variables or database. It serves prebuilt pages and client-side interactions. Push this repository's `main` branch to update the connected Vercel project. GitHub Actions checks lint and build on pushes and pull requests.
+The portfolio works on Vercel Hobby without environment variables or a database. Its project guide returns curated, source-linked answers by default. To enable NVIDIA-generated answers, add `NVIDIA_API_KEY` and `PORTFOLIO_AI_ENABLED=true` as server-side Vercel environment variables, then redeploy. `NVIDIA_MODEL` is optional and defaults to `meta/llama-3.1-8b-instruct`. Never add the key to a `NEXT_PUBLIC_*` variable or commit it. The route limits question length, requests per minute, and daily requests in memory. These limits are per server instance and are not a substitute for a shared rate limiter or provider quota controls on a high-traffic deployment. If NVIDIA is unavailable, the guide returns the curated answer.
+
+The SkillUp importer lab is a browser-only teaching model. Choose input, switch between dry run and simulated apply, and run it. Applying the changed record updates the sample SQL version; repeating the same run produces zero writes. Reset restores the initial sample. It does not connect to SkillUp or any production data.
+
+Push this repository's `main` branch to update the connected Vercel project. GitHub Actions checks lint and build on pushes and pull requests.
 
 The experience section and PDF resume list the American Express role as Jan 2026 to Present. The existing portrait is kept near its native 232 × 295 resolution.

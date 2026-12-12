@@ -6,6 +6,7 @@ import { projects } from "@/app/data/projects";
 
 const actions = [
   { label: "Selected work", description: "Explore projects", href: "/#work", group: "Navigate", icon: "↗" },
+  { label: "Ask about the work", description: "Source-linked portfolio guide", href: "/#ask", group: "Navigate", icon: "↗" },
   { label: "Experience", description: "American Express work", href: "/#experience", group: "Navigate", icon: "↗" },
   { label: "System explorer", description: "Explore architecture", href: "/#systems", group: "Navigate", icon: "↗" },
   { label: "Engineering lab", description: "Run the importer simulation", href: "/#lab", group: "Navigate", icon: "↗" },

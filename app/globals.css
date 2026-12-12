@@ -79,3 +79,4 @@
 .note-top{color:#50624f}
 .product-tour-head>div>span,.product-tour-caption span{color:#4b614b}
 .product-tour-chrome span{color:#526152}
+.lab-reset{display:block;margin:16px 0 0;background:none;border:0;padding:6px 0;color:#bed0bc;font-size:10px;font-weight:800;letter-spacing:.1em;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.lab-reset:hover{color:var(--lime)}.lab-reset:disabled{opacity:.5;cursor:wait}.lab-result.rejected{background:#49332b;border-color:#ad8069}.lab-result.preview{background:#28394a;border-color:#63899b}
