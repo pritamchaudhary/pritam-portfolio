@@ -80,3 +80,5 @@
 .product-tour-head>div>span,.product-tour-caption span{color:#4b614b}
 .product-tour-chrome span{color:#526152}
 .lab-reset{display:block;margin:16px 0 0;background:none;border:0;padding:6px 0;color:#bed0bc;font-size:10px;font-weight:800;letter-spacing:.1em;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.lab-reset:hover{color:var(--lime)}.lab-reset:disabled{opacity:.5;cursor:wait}.lab-result.rejected{background:#49332b;border-color:#ad8069}.lab-result.preview{background:#28394a;border-color:#63899b}
+.lab-input-label{display:block;margin:28px 0 12px}.lab-input{display:block;width:100%;min-height:130px;resize:vertical;background:#111b17;border:1px solid #566a56;border-radius:0;padding:13px;color:#edf6e7;font:500 13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace}.lab-input:focus{outline:2px solid var(--lime);outline-offset:2px}.lab-hint{margin-top:9px;color:#adc0ae;font-size:11px;line-height:1.5}.lab-records{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.lab-records strong{overflow-wrap:anywhere}
+.lab-footnote a{color:#d9fa58;text-decoration:underline;text-underline-offset:3px}
