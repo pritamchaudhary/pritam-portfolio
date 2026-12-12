@@ -61,7 +61,7 @@ export default function CommandPalette({ open, onClose, onOpen }) {
   function select(action) {
     onClose();
     if (action.external) window.open(action.href, "_blank", "noopener,noreferrer");
-    else if (action.href.startsWith("mailto:")) window.location.href = action.href;
+    else if (action.href.startsWith("mailto:")) window.location.assign(action.href);
     else router.push(action.href);
   }
 

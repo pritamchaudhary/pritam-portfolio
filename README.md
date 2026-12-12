@@ -1,6 +1,6 @@
 # Pritam Kumar — Portfolio
 
-A personal portfolio for Pritam Kumar, built with Next.js 15, React 19, Motion, and Tailwind CSS. The visual system uses editorial typography, an interactive orbital hero, scroll motion, responsive project showcases, and detailed case studies.
+A personal portfolio for Pritam Kumar, built with Next.js 16, React 19, Motion, and Tailwind CSS. The visual system uses editorial typography, an interactive orbital hero, scroll motion, responsive project showcases, and detailed case studies.
 
 ## Run locally
 
