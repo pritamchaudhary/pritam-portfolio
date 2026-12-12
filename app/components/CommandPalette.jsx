@@ -15,6 +15,8 @@ const actions = [
   ...projects.map((project) => ({ label: project.name, description: project.category, href: `/projects/${project.slug}`, group: "Projects", icon: project.id })),
   { label: "Safe repeatable imports", description: "Data engineering note", href: "/notes/safe-repeatable-imports", group: "Notes", icon: "01" },
   { label: "AI memory and freshness", description: "Knowledge systems note", href: "/notes/ai-memory-needs-forgetting", group: "Notes", icon: "02" },
+  { label: "Retrieval is not permission", description: "AI trust note", href: "/notes/retrieval-is-not-permission", group: "Notes", icon: "03" },
+  { label: "Approvals are data integrity", description: "Product systems note", href: "/notes/approvals-are-data-integrity", group: "Notes", icon: "04" },
   { label: "Resume", description: "Open PDF", href: "/pritam-resume.pdf", group: "More", icon: "↗", external: true },
   { label: "GitHub", description: "See more code", href: "https://github.com/pritamchaudhary", group: "More", icon: "↗", external: true },
   { label: "Email Pritam", description: "Start a conversation", href: "mailto:pritamchaudhary901@gmail.com", group: "More", icon: "↗" },

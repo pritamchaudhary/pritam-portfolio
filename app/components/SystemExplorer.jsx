@@ -7,26 +7,26 @@ const systems = [
   {
     name: "SkillUp",
     label: "LEARNING PLATFORM",
-    summary: "A learning product that connects a polished employee experience to dependable data, rewards, and delivery systems.",
+    summary: "A learning platform where missions, certificate review, and points share one accountable workflow.",
     nodes: [
-      { icon: "01", title: "Experience", stack: "React", detail: "Missions, progress, certificates, and a guided career journey." },
-      { icon: "02", title: "Application", stack: "Node.js + Express", detail: "Authenticated APIs, role based access, and business rules." },
-      { icon: "03", title: "Data integrity", stack: "PostgreSQL", detail: "Transactional rewards and an idempotent skills framework importer." },
-      { icon: "04", title: "Delivery", stack: "OpenShift + Helm", detail: "Container deployment across two data centers with CI/CD." },
+      { icon: "01", title: "Experience", stack: "React + Vite", detail: "Learner and admin interfaces cover missions, progress, proof review, leaderboards, and reporting." },
+      { icon: "02", title: "Application", stack: "Express + Sequelize", detail: "REST APIs apply authentication, role checks, and the rules that connect reviews to progress." },
+      { icon: "03", title: "Trusted state", stack: "PostgreSQL + encrypted storage", detail: "Transactions protect reward updates; certificate files live in encrypted object storage with access checks." },
+      { icon: "04", title: "Delivery", stack: "Jenkins + Helm", detail: "Automated checks feed container releases to a Kubernetes platform with health probes and scaling." },
     ],
-    principles: ["Transactions for exact-once rewards", "Advisory locks for safe imports", "SSO and role based access", "Automated deployment"],
+    principles: ["Transactional reward updates", "Dry runs and locks for imports", "SSO and server-side roles", "Tested deployment pipeline"],
   },
   {
     name: "Memora",
     label: "ENTERPRISE AI MEMORY",
-    summary: "A knowledge layer that helps copilots reuse evidence and refresh it when the underlying source changes.",
+    summary: "A governed knowledge layer that connects AI clients to evidence without treating similarity as permission.",
     nodes: [
-      { icon: "01", title: "Copilots", stack: "ChatGPT + Copilot", detail: "AI clients ask for relevant internal knowledge." },
-      { icon: "02", title: "MCP layer", stack: "Model Context Protocol", detail: "Integrations translate requests and connect tools to sources." },
-      { icon: "03", title: "Knowledge", stack: "Jira + Confluence + GitHub", detail: "Enterprise content is retrieved with supporting evidence." },
-      { icon: "04", title: "Memory", stack: "Persistent storage", detail: "Stored facts can be reused and refreshed as sources change." },
+      { icon: "01", title: "Interfaces", stack: "React + AI clients", detail: "A web experience and MCP-connected clients ask for governed context through shared services." },
+      { icon: "02", title: "Services", stack: "FastAPI + MCP", detail: "REST and MCP interfaces share retrieval, authorization, and knowledge lifecycle logic." },
+      { icon: "03", title: "Evidence", stack: "Jira + Confluence + GitHub", detail: "Source adapters bring in permitted documents and attach provenance to useful facts." },
+      { icon: "04", title: "Memory", stack: "PostgreSQL + pgvector", detail: "Stored versions and source dependencies help decide when knowledge can be reused or needs revalidation." },
     ],
-    principles: ["Evidence alongside answers", "Reuse before repeated retrieval", "Stale knowledge detection", "Source aware refresh"],
+    principles: ["Permission before reuse", "Facts linked to evidence", "Source-aware revalidation", "Vector search is a candidate signal"],
   },
 ];
 

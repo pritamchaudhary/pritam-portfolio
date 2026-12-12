@@ -32,6 +32,7 @@ export default async function NotePage({ params }) {
       <div className={styles.intro}><div className={styles.eyebrow}><i/>{note.topic} <span>/</span> {note.readingTime}</div><h1>{note.title}</h1><p>{note.intro}</p></div>
       <div className={styles.articleGrid}><aside><div>WRITTEN BY</div><strong>Pritam Kumar</strong><span>Software Engineer</span><hr/><div>IN THIS NOTE</div>{note.sections.map((section, index) => <a key={section.heading} href={`#section-${index + 1}`}>0{index + 1} / {section.heading}</a>)}</aside><div className={styles.body}>
         <section className={styles.context}><span>CONTEXT</span><p>{note.context}</p></section>
+        <div className={styles.flow} aria-label="Engineering flow">{note.flow.map((step, index) => <div key={step}><span>0{index + 1}</span><strong>{step}</strong></div>)}</div>
         {note.sections.map((section, index) => <section key={section.heading} id={`section-${index + 1}`} className={styles.section}><span>0{index + 1} / THE IDEA</span><h2>{section.heading}</h2><p>{section.body}</p></section>)}
         <div className={styles.takeaway}><span>THE TAKEAWAY</span><p>{note.takeaway}</p></div>
         <p className={styles.disclosure}>{note.note}</p>

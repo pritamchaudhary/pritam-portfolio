@@ -7,14 +7,15 @@ import Arrow from "./Arrow";
 
 const github = "https://github.com/pritamchaudhary";
 const workStories = [
-  { id: "01 / PLATFORM", title: "SkillUp", body: "Led a three-person team as primary engineer to take an internal learning platform from prototype to production across two data centers. Built the React and Node.js product, transactional rewards, secure certificate storage, and Kubernetes delivery pipeline.", tags: ["React", "PostgreSQL", "OpenShift", "Helm"] },
-  { id: "02 / AI SYSTEMS", title: "Memora", body: "Built an MCP-based enterprise knowledge platform connecting copilots with Jira, Confluence, GitHub, and internal documents. Added reusable evidence storage and source change detection to keep retrieved knowledge current.", tags: ["MCP", "Knowledge retrieval", "LLM integrations"] },
+  { id: "01 / PLATFORM", title: "SkillUp", body: "Primary engineer on a three-person team taking an internal learning platform from prototype to production. Built learner and admin flows around missions, proof review, and rewards, with transactional data updates and a Kubernetes delivery pipeline.", tags: ["React + Vite", "Node.js + Express", "PostgreSQL", "Kubernetes + Helm"] },
+  { id: "02 / AI SYSTEMS", title: "Memora", body: "Built MCP-based integrations for an enterprise knowledge platform. The Python and React system links answers to evidence, checks access and source freshness before reuse, and serves both a web interface and AI clients.", tags: ["Python + FastAPI", "React", "MCP", "PostgreSQL + pgvector"] },
   { id: "03 / DATA", title: "Analytics pipelines", body: "Developed BigQuery ETL/ELT pipelines and orchestrated them with Airflow DAGs to turn raw data into analytics-ready tables through scheduled, dependency-aware workflows.", tags: ["BigQuery", "Apache Airflow", "SQL"] },
 ];
 const capabilities = [
-  { id: "01", title: "Product engineering", detail: "React, Next.js, TypeScript, Node.js, Express, REST APIs" },
-  { id: "02", title: "Data & intelligence", detail: "PostgreSQL, MongoDB, BigQuery, Airflow, MCP, knowledge retrieval" },
-  { id: "03", title: "Production systems", detail: "Kubernetes, OpenShift, Docker, Helm, Jenkins, AWS, security" },
+  { id: "01", title: "Interfaces", detail: "React, Next.js, Vite, TypeScript, Tailwind CSS, Sass, Framer Motion" },
+  { id: "02", title: "APIs & AI", detail: "Node.js, Express, Python, FastAPI, Pydantic, REST, Model Context Protocol" },
+  { id: "03", title: "Data systems", detail: "PostgreSQL, Sequelize, Psycopg, pgvector, MongoDB, BigQuery, Airflow" },
+  { id: "04", title: "Delivery & quality", detail: "Docker, Kubernetes, Helm, Jenkins, Vault, S3, Jest, Vitest, Playwright" },
 ];
 
 function Heading({ index, title, aside }) { return <div className="section-heading"><div><p className="eyebrow"><i />{index}</p><h2>{title}</h2></div>{aside && <p className="section-aside">{aside}</p>}</div>; }
@@ -36,5 +37,5 @@ export function About() { return <section id="about" className="section about-se
 export function Toolkit() { return <section className="toolkit-section"><div className="container"><Reveal><p className="eyebrow"><i/>04 / TOOLKIT</p><div className="toolkit-head"><h2>Where I make<br/><em>things happen.</em></h2><p>A flexible stack shaped by the problem, with equal attention to usability and reliability.</p></div></Reveal><div className="capabilities">{capabilities.map(c => <Reveal className="capability" key={c.id}><span>{c.id}</span><h3>{c.title}</h3><p>{c.detail}</p><Arrow /></Reveal>)}</div></div></section>; }
 
 export function Notes() {
-  return <section id="notes" className="notes-section"><div className="container"><Reveal><div className="notes-head"><div><p className="eyebrow"><i/>FROM THE BUILD LOG</p><h2>Ideas worth<br/><em>writing down.</em></h2></div><p>A closer look at engineering patterns behind the work.</p></div></Reveal><div className="note-grid">{notes.map((note) => <Reveal key={note.slug}><a href={`/notes/${note.slug}`} className="note-card"><div className="note-top"><span>{note.topic}</span><span>{note.readingTime}</span></div><div className="note-glyph" aria-hidden="true">{note.number === "01" ? "⌘" : "✳"}</div><div><h3>{note.title}</h3><p>{note.description}</p></div><div className="note-bottom"><span>READ NOTE / {note.number}</span><Arrow /></div></a></Reveal>)}</div></div></section>;
+  return <section id="notes" className="notes-section"><div className="container"><Reveal><div className="notes-head"><div><p className="eyebrow"><i/>FROM THE BUILD LOG</p><h2>Ideas worth<br/><em>writing down.</em></h2></div><p>A closer look at engineering patterns behind the work.</p></div></Reveal><div className="note-grid">{notes.map((note) => <Reveal key={note.slug}><a href={`/notes/${note.slug}`} className="note-card"><div className="note-top"><span>{note.topic}</span><span>{note.readingTime}</span></div><div className="note-glyph" aria-hidden="true">{note.glyph}</div><div><h3>{note.title}</h3><p>{note.description}</p></div><div className="note-bottom"><span>READ NOTE / {note.number}</span><Arrow /></div></a></Reveal>)}</div></div></section>;
 }
