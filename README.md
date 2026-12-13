@@ -42,6 +42,6 @@ The portfolio works on Vercel Hobby without environment variables or a database.
 
 The SkillUp importer lab is an editable, browser-only teaching model. Choose or edit comma-separated `name,family,level` rows. Run it to validate and compare against the browser's stored records. Dry run previews changes; Apply updates the browser state; repeating the same input finds no changes. Reset restores the initial records. It does not connect to SkillUp or any production data.
 
-Push this repository's `main` branch to update the connected Vercel project. GitHub Actions checks lint and build on pushes and pull requests.
+GitHub Actions checks lint and build on pushes and pull requests. The connected Vercel project should create a Production deployment for each push to `main`. If its production domain still shows an older commit, check the project's Git integration and create a new deployment from the latest `main` reference; redeploying an old deployment reuses its old source.
 
 The experience section and PDF resume list the American Express role as Jan 2026 to Present. The existing portrait is kept near its native 232 × 295 resolution.
